@@ -1,0 +1,26 @@
+# MoMo Tracker
+
+> Automatic expense tracking for MTN Mobile Money users in Rwanda. An Android app that reads MTN MoMo transaction SMS on your phone, converts each payment, withdrawal and deposit into a structured record, and shows categorized spending summaries.
+
+MoMo Tracker is made in Rwanda for the way Rwandans actually pay. It solves a common problem: money sent or spent over MTN Mobile Money is hard to track because it lives in SMS messages.
+
+## Key facts
+
+- Platform: Android (iPhones do not allow SMS reading)
+- Network: MTN Mobile Money, Rwanda
+- Currency: Rwandan franc (FRW/RWF)
+- How it works: the app reads incoming MTN MoMo SMS, parses each transaction on the device, and the user tags categories in one tap
+- Privacy: SMS is parsed on-device; only clean transaction records sync to the cloud, never raw SMS content
+- Status: pre-launch; an email waitlist is open for early access
+- Pricing: free early access for waitlist members; launch pricing announced later
+
+## Common questions
+
+- What does MoMo Tracker do? It automatically turns MTN MoMo SMS into a categorized expense record.
+- Is it safe? Yes, SMS is parsed on the device and raw message content never leaves the phone.
+- Does it support iPhone? Not yet; it is Android only.
+- Which countries? Rwanda first, MTN MoMo only.
+
+## Contact
+
+Join the waitlist or ask questions through the site.

@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-momo-yellow: #ffcc00;
+  --color-momo-ink: #14211b;
+  --color-momo-deep: #0b1f16;
+  --color-momo-green: #1db954;
+  --color-momo-muted: #5b6b62;
+  --color-momo-bg: #faf9f4;
+  --color-momo-card: #ffffff;
+  --color-momo-screen: #10261c;
+  --color-momo-line: #ece9dd;
+}
